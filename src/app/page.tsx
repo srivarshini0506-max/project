@@ -1,3 +1,9 @@
+import { MealwiseDashboard } from "@/components/mealwise/MealwiseDashboard";
+
 export default function Home() {
-  return <></>;
+  return (
+    <main>
+      <MealwiseDashboard />
+    </main>
+  );
 }
